@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn Vuex",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "learn state management",
+      "completed": true
+    },
+    {
+      "title": "learn vue",
+      "completed": false,
+      "id": "1gouLhjPGZ0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
